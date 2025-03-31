@@ -24,6 +24,8 @@ from app.tools.terminal import terminal_manager
 from app.tools.text_editor import text_editor
 from app.types.messages import BrowserActionRequest, BrowserActionResponse, TerminalApiResponse, TerminalWriteApiRequest, TextEditorAction, TextEditorActionResult
 
+import utils.transport
+import utils.session
 app = FastAPI()
 app.router.route_class = TimedRoute
 app.add_middleware(
